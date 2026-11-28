@@ -1,0 +1,13 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Assignment4
+{
+    internal class Genre
+    {
+        Fiction,
+        NonFiction,
+        Science
+    }
+}
