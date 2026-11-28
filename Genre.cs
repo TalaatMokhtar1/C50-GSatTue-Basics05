@@ -4,10 +4,10 @@ using System.Text;
 
 namespace Assignment4
 {
-    internal class Genre
+    internal enum Genre
     {
-      //  Fiction,
-      //  NonFiction,
-      //  Science
+      Fiction,
+      NonFiction,
+        Science
     }
 }
