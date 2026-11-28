@@ -29,6 +29,14 @@
             // وبما إن Book و Program في نفس المشروع، فـ Main قدرت توصله وتطبعه عادي.
             #endregion
 
+            #region Question 3
+            // 3 - Add a public string Title; field to Book. Set it and print it from Main.
+
+            Book book = new Book();
+            book.Title = "Clean Code";
+            Console.WriteLine(book.Title);
+            #endregion
+
 
         }
     }
