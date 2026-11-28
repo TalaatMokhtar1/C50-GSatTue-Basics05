@@ -6,8 +6,8 @@ namespace Assignment4
 {
     internal class Genre
     {
-        Fiction,
-        NonFiction,
-        Science
+      //  Fiction,
+      //  NonFiction,
+      //  Science
     }
 }

@@ -12,10 +12,22 @@
             //Console.WriteLine(book.password);
 
             // اللي بيحصل: هيطلع Compile-time Error ومش هيرضى يعمل build:
-            // السبب: لأن password معمول private، وأي عنصر نوعه private بيتشاف ويُستخدم
+            // السبب: لأن password معمول private، وأي member نوعه private بيتشاف ويُستخدم
             // جوا نفس الـ class (Book) بس، ومينفعش نوصل له من بره الـ class زي Main (اللي جوا Program).
             #endregion
 
+            #region Question 2
+            // 2 - Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
+            // Why?
+
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock);
+
+            // هل هيعمل compile؟ أيوه هيعمل compile وهيطبع 5.
+            // السبب: لأن copiesInStock معمول internal، وأي member نوعه internal
+            // متاح ويتشاف من أي class تاني طالما الاتنين جوا نفس المشروع .
+            // وبما إن Book و Program في نفس المشروع، فـ Main قدرت توصله وتطبعه عادي.
+            #endregion
 
 
         }
